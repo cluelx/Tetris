@@ -1,0 +1,142 @@
+#nice {
+  line-height: 1.8;
+  color: #2b2b2b;
+  font-family: Optima-Regular, Optima, PingFangTC-Light, PingFangSC-light, PingFangTC-light;
+  letter-spacing: 2px;
+  background-image: linear-gradient(90deg, rgba(50, 0, 0, 0.04) 3%, rgba(0, 0, 0, 0) 3%), linear-gradient(360deg, rgba(50, 0, 0, 0.04) 3%, rgba(0, 0, 0, 0) 3%);
+  background-size: 20px 20px;
+  background-position: center center;
+}
+p{
+font-size:15px !important;
+}
+/* 一级标题 */
+
+h1 {
+  display: table;
+  margin: 30px auto 20px auto !important;
+  padding: 10px !important;
+  background-image: linear-gradient(to left,     rgb(253, 213, 231), rgb(194, 226, 249));
+  border-width: 1px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 3px #ccc;
+  font-size: 20px !important;
+  text-align:center;
+}
+
+h2 {
+  display: table;
+  margin: 30px auto 20px auto !important;
+  padding: 0px 10px !important;
+  border-bottom: 5px solid #205792;
+  text-align: center;
+  font-size: 18px !important;
+}
+
+
+/* 三级标题 */
+
+h3 {
+  border-bottom: #2b2b2b;
+}
+
+h3:before {
+  content: "✒️ ";
+}
+
+
+
+h4:before {
+  content: "✏️";
+}
+
+h5 {
+  background-color: #f1f1f1;
+  border-left: 5px solid #fff;
+  padding-left: 5px !important;
+  box-shadow: -3px 0px #205792;
+}
+
+h6 {
+  border-left: 5px solid rgba(0, 0, 0, 0);
+  box-shadow: 0px 2px #205792;
+}
+img{
+  width:95%;
+  margin: 5px auto 8px auto !important;
+  border-radius: 5px;
+  box-shadow:3px 2px 3px #ccc ;
+}
+strong{
+color:#ff4c00 !important;
+}
+em{ 
+font-weight:800;
+font-style:normal !important;
+}
+
+
+/* 链接 */
+.markdown-preview a {
+  color: #3498db;
+  text-decoration: none;
+  /* 添加悬停效果 */
+  transition: color 0.3s ease;
+}
+
+.markdown-preview a:hover {
+  color: #2980b9;
+  text-decoration: underline;
+}
+
+/* 列表样式 */
+.markdown-preview ul, .markdown-preview ol {
+  margin: 20px 0;
+  padding-left: 40px;
+}
+
+/* 列表项 */
+.markdown-preview li {
+  margin-bottom: 10px;
+}
+
+/* 代码块 */
+.markdown-preview pre {
+  white-space: pre-wrap; /* 允许换行 */
+  overflow-x: hidden; /* 隐藏水平溢出内容 */
+  word-wrap: break-word; /* 自动换行 */
+  background-color: #e9eae2;
+}
+
+/* 行内代码 */
+.markdown-preview code {
+  -webkit-font-smoothing: antialiased; /* 改善字体显示效果 */
+  -moz-osx-font-smoothing: grayscale; /* 改善字体显示效果 */
+  overflow-wrap: break-word; /* 自动换行 */
+}
+
+
+/* 图片样式 */
+.markdown-preview img {
+  /* 居中显示图片 */
+  display: block;
+  margin: 20px auto;
+  /* 添加边框和阴影 */
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 100%;
+}
+
+/* 表格样式 */
+.markdown-preview table {
+  width: 100%; /* 使表格宽度占满 */
+  border-collapse: collapse; /* 合并边框 */
+  margin: 20px 0; /* 表格上下间距 */
+}
+
+
+
+.markdown-preview tr:nth-child(even) {
+  background-color: #ecf0f1; /* 偶数行背景色 */
+}
